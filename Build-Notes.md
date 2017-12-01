@@ -16,4 +16,8 @@ Building (for x86):
 
 For different version of gcc/g++:
 
-`CC=g++-4.8 gcc-4.8 scons build/x86/gem5.opt`
+`export LD_LIBRARY_PATH=<protoc_dir>`
+
+`CC=g++-4.8 gcc-4.8 scons -j <num_jobs> build/x86/gem5.opt`
+
+

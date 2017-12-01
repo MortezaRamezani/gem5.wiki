@@ -7,7 +7,7 @@ Prerequisite:
 protobuf version 2.X, doesn't support version 3, you might need to build it from source:
 https://github.com/google/protobuf/releases/tag/v2.6.1
 
-`sudo apt-get install protobuf-compiler libprotobuf-dev`
+`sudo apt-get install protobuf-compiler libprotobuf-dev libgoogle-perftools-dev`
 
 
 Building (for x86):

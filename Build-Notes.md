@@ -1,16 +1,19 @@
 Welcome to the gem5 wiki!
 
-before installation
-sudo apt-get install scons
+Prerequisite:
 
-# protobuf version 2.X, doesn't support version 3, you might need to build it from source:
-# https://github.com/google/protobuf/releases/tag/v2.6.1
+`sudo apt-get install scons`
 
-sudo apt-get install protobuf-compiler libprotobuf-dev 
+protobuf version 2.X, doesn't support version 3, you might need to build it from source:
+https://github.com/google/protobuf/releases/tag/v2.6.1
+
+`sudo apt-get install protobuf-compiler libprotobuf-dev`
 
 
 Building (for x86):
+
 `scons build/x86/gem5.opt`
 
-for different version of gcc/g++:
+For different version of gcc/g++:
+
 `CC=g++-4.8 gcc-4.8 scons build/x86/gem5.opt`

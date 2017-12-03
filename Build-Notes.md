@@ -18,6 +18,6 @@ For different version of gcc/g++:
 
 `export LD_LIBRARY_PATH=<protoc_dir>`
 
-`CC=g++-4.8 gcc-4.8 scons -j <num_jobs> build/x86/gem5.opt`
+`CC=gcc-4.8 CXX=g++-4.8 scons -j <num_jobs> build/x86/gem5.opt`
 
 

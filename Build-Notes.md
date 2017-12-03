@@ -1,4 +1,4 @@
-Welcome to the gem5 wiki!
+This tutorial has been tested and completely working on Ubuntu 16.04, using g++ (4.8) and protobuf (2.6.1), probably working on other versions (except protobuf, because of gem5 limitation) with few changes.
 
 Prerequisite:
 
@@ -15,11 +15,10 @@ then to compile gem5 do this:
 
 `export LD_LIBRARY_PATH=/opt/protobuf/`
 
+`export LD_RUN_PATH=/opt/protobuf/lib/`
+
 `export LIBRARY_PATH=/opt/protobuf/lib/`
 
-and when running:
-
-`export LD_LIBRARY_PATH=/opt/protobuf/lib/`
 
 
 Building (for x86):
@@ -28,6 +27,5 @@ Building (for x86):
 
 For different version of gcc/g++:
 
-`CC=gcc-4.8 CXX=g++-4.8 scons -j <num_jobs> build/x86/gem5.opt`
-
+`CC=gcc-4.8 CXX=g++-4.8 scons -j 4 build/X86/gem5.opt`
 

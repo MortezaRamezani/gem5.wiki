@@ -24,7 +24,7 @@ then to compile gem5 do this:
 
 Building (for x86):
 
-`scons build/x86/gem5.opt`
+`scons -j 4 build/x86/gem5.opt`
 
 For different version of gcc/g++:
 

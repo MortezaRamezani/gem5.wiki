@@ -13,11 +13,12 @@ If you install it in /usr/local/ (on Ubuntu 14.04+ at least) it will mess up wit
 
 then to compile gem5 do this:
 
-`export LD_LIBRARY_PATH=/opt/protobuf/`
-
 `export LD_RUN_PATH=/opt/protobuf/lib/`
 
 `export LIBRARY_PATH=/opt/protobuf/lib/`
+
+when running gem5 do this:
+`export LD_LIBRARY_PATH=/opt/protobuf/`
 
 
 

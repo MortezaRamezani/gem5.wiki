@@ -1,4 +1,4 @@
-This tutorial has been tested and completely working on Ubuntu 16.04, using g++ (4.8) and protobuf (2.6.1), probably working on other versions (except protobuf, because of gem5 limitation) with few changes.
+This note is valid on Ubuntu 16.04, using g++ (4.8) and protobuf (2.6.1), probably working on other versions (except protobuf, because of gem5 limitation) with few changes.
 
 Prerequisite:
 

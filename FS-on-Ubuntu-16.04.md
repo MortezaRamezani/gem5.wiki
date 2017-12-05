@@ -16,7 +16,7 @@ confirm with parted using following link:
 
 http://www.mariobadr.com/ubuntu-1404-disk-images-for-gem5.html
 
-then un-set the loop device:
+then detach the loop device:
 
 `sudo losetup -d /dev/loop0`
 

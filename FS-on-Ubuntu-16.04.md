@@ -23,3 +23,5 @@ then detach the loop device:
 follow the rest from Mario and Jason websites.
 
 http://www.lowepower.com/jason/creating-disk-images-for-gem5.html
+
+./build/X86/gem5.opt configs/graph/fs-run.py

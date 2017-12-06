@@ -1,7 +1,9 @@
+## EXPERIMENTAL, DO NOT FOLLOW:
 
-experimental, DO NOT FOLLOW:
 install build-essential, mpich and libboost-all-dev
 
-also openssh-client!
+also openssh-clien (mpich needs it!)
 
-if you get any init 
+if you get any init error, disable corresponding service in /etc/init:
+
+echo manual | tee SERVICE.override
